@@ -1,0 +1,29 @@
+[
+    {
+      "id": "plus-turbo-mt-6",
+      "name": "Plus Turbo",
+      "subtitle": "Essential Comfort",
+      "price": 111000,
+      "transmission": "MT",
+      "fuel": "Petrol",
+      "seats": "6 Seater"
+    },
+    {
+      "id": "max-turbo-at-7",
+      "name": "Max Turbo Alpha",
+      "subtitle": "Premium Suite",
+      "price": 125000,
+      "transmission": "AT",
+      "fuel": "Diesel",
+      "seats": "7 Seater"
+    },
+    {
+      "id": "shine-at-6",
+      "name": "Shine+ Edition",
+      "subtitle": "Luxury EV Accent",
+      "price": 132000,
+      "transmission": "AT",
+      "fuel": "Petrol",
+      "seats": "6 Seater"
+    }
+  ]

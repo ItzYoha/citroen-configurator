@@ -1,0 +1,48 @@
+[
+    {
+      "category": "Exterior Features",
+      "items": [
+        {
+          "id": "ext-led-lights",
+          "name": "Eco-LED Headlamps",
+          "price": 450,
+          "details": [
+            "Signature Citroën double-chevron lighting design",
+            "30% brighter visibility with reduced energy drain"
+          ]
+        },
+        {
+          "id": "ext-alloys",
+          "name": "17-inch Diamond Cut Alloys",
+          "price": 850,
+          "details": [
+            "Two-tone aerodynamic alloy architecture",
+            "High-durability gloss finish"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Interior Features",
+      "items": [
+        {
+          "id": "int-infotainment",
+          "name": "10-inch Custom Touchscreen",
+          "price": 600,
+          "details": [
+            "Wireless Apple CarPlay & Android Auto connectivity",
+            "Integrated EV-specific routing matrix"
+          ]
+        },
+        {
+          "id": "int-seats",
+          "name": "Advanced Comfort Seats",
+          "price": 500,
+          "details": [
+            "High-density foam core with extra 15mm padding",
+            "Ergonomic lumbar support adjustments"
+          ]
+        }
+      ]
+    }
+  ]
